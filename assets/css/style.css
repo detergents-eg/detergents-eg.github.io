@@ -897,3 +897,7 @@ html.js .reveal.is-in{ opacity:1; transform:none; }
   html.js .reveal{ opacity:1 !important; transform:none !important; }
   .site-header,.to-top,.marquee{ display:none; }
 }
+
+/* إخفاء الصفوف والعناصر الفاضية تمامًا */
+.contact-list li[hidden],
+.sku[hidden]{ display:none; }
