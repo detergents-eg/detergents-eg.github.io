@@ -901,3 +901,5 @@ html.js .reveal.is-in{ opacity:1; transform:none; }
 /* إخفاء الصفوف والعناصر الفاضية تمامًا */
 .contact-list li[hidden],
 .sku[hidden]{ display:none; }
+
+[hidden]{ display:none !important; }

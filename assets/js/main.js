@@ -24,8 +24,10 @@
       el.setAttribute("href", link);
       el.setAttribute("target", "_blank");
       el.setAttribute("rel", "noopener");
+      el.hidden = false;
     } else {
-      el.setAttribute("href", "#contact");
+      /* مفيش رقم واتساب متسجل: الزرار يتخفي بدل ما يبقى لينك ميت */
+      el.hidden = true;
     }
   });
 
@@ -34,8 +36,10 @@
     if (telNum) {
       el.setAttribute("href", "tel:" + telNum);
       if (cfg.phoneText && !el.children.length) el.textContent = "اتصال: " + cfg.phoneText;
+      el.hidden = false;
     } else {
-      el.setAttribute("href", "#contact");
+      /* مفيش رقم تليفون: الزرار يتخفي */
+      el.hidden = true;
     }
   });
 
