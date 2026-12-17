@@ -138,7 +138,7 @@
             <h3>سائل غسيل الملابس</h3>
             <p>سائل غسيل مركّز للملابس، للغسيل اليدوي والغسالات، ومتوفر بأحجام الجملة.</p>
             <div class="product-meta">
-              <span class="sku">كود المنتج: <b>يُضاف</b></span>
+              <span class="sku" data-hide-if-empty hidden>كود المنتج: <b data-field="sku"></b></span>
               <span class="price">السعر عند الطلب</span>
             </div>
             <a class="btn btn-wa btn-block" data-wa data-product="سائل غسيل الملابس" href="#contact">اطلب على واتساب</a>
@@ -153,7 +153,7 @@
             <h3>صابون سائل</h3>
             <p>صابون سائل لغسل اليدين والأدوات، برغوة كثيفة ورايحة منعشة.</p>
             <div class="product-meta">
-              <span class="sku">كود المنتج: <b>يُضاف</b></span>
+              <span class="sku" data-hide-if-empty hidden>كود المنتج: <b data-field="sku"></b></span>
               <span class="price">السعر عند الطلب</span>
             </div>
             <a class="btn btn-wa btn-block" data-wa data-product="صابون سائل" href="#contact">اطلب على واتساب</a>
@@ -168,7 +168,7 @@
             <h3>جل منظف</h3>
             <p>جل منظف للأسطح والأرضيات، سهل الشطف ومناسب للتنظيف اليومي.</p>
             <div class="product-meta">
-              <span class="sku">كود المنتج: <b>يُضاف</b></span>
+              <span class="sku" data-hide-if-empty hidden>كود المنتج: <b data-field="sku"></b></span>
               <span class="price">السعر عند الطلب</span>
             </div>
             <a class="btn btn-wa btn-block" data-wa data-product="جل منظف" href="#contact">اطلب على واتساب</a>
@@ -183,7 +183,7 @@
             <h3>شامبو سائل</h3>
             <p>شامبو شعر برغوة كريمية ورايحة تدوم، متوفر بأحجام الجملة.</p>
             <div class="product-meta">
-              <span class="sku">كود المنتج: <b>يُضاف</b></span>
+              <span class="sku" data-hide-if-empty hidden>كود المنتج: <b data-field="sku"></b></span>
               <span class="price">السعر عند الطلب</span>
             </div>
             <a class="btn btn-wa btn-block" data-wa data-product="شامبو سائل" href="#contact">اطلب على واتساب</a>
@@ -198,7 +198,7 @@
             <h3>صابون بريحة</h3>
             <p>صابون معطّر بزيت عطري، رايحته تفضل على الجسم بعد الاستحمام.</p>
             <div class="product-meta">
-              <span class="sku">كود المنتج: <b>يُضاف</b></span>
+              <span class="sku" data-hide-if-empty hidden>كود المنتج: <b data-field="sku"></b></span>
               <span class="price">السعر عند الطلب</span>
             </div>
             <a class="btn btn-wa btn-block" data-wa data-product="صابون بريحة" href="#contact">اطلب على واتساب</a>
@@ -213,7 +213,7 @@
             <h3>بريل — غسيل الأطباق</h3>
             <p>سائل غسيل أطباق يشيل الدهون بسرعة ويعطي رغوة طويلة.</p>
             <div class="product-meta">
-              <span class="sku">كود المنتج: <b>يُضاف</b></span>
+              <span class="sku" data-hide-if-empty hidden>كود المنتج: <b data-field="sku"></b></span>
               <span class="price">السعر عند الطلب</span>
             </div>
             <a class="btn btn-wa btn-block" data-wa data-product="بريل غسيل الأطباق" href="#contact">اطلب على واتساب</a>
@@ -306,35 +306,29 @@
           <a class="btn btn-ghost-light btn-lg" data-tel href="#contact">اتصال تليفوني</a>
         </div>
 
-        <div class="contact-note" id="contactNote">
-          <strong>مكان البيانات الناقصة</strong>
-          <span data-missing-list>رقم الواتساب ورقم التليفون</span> لسه ما اتضافوش.
-          اكتبهم في ملف الإعدادات ده:
-          <bdi class="path" dir="ltr">assets/js/site-config.js</bdi>
-          وهيظهروا هنا وفي كل أزرار الطلب أوتوماتيك.
-        </div>
-      </div>
+              </div>
 
       <div class="contact-card reveal">
         <h3>بيانات التواصل</h3>
         <ul class="contact-list">
-          <li>
+          <li hidden data-hide-if-empty>
             <span class="ci" aria-hidden="true">واتساب</span>
-            <span class="cv" data-field="whatsapp">يُضاف</span>
+            <span class="cv" data-field="whatsapp"></span>
           </li>
-          <li>
+          <li hidden data-hide-if-empty>
             <span class="ci" aria-hidden="true">تليفون</span>
-            <span class="cv" data-field="phone">يُضاف</span>
+            <span class="cv" data-field="phone"></span>
           </li>
-          <li>
+          <li hidden data-hide-if-empty>
             <span class="ci" aria-hidden="true">العنوان</span>
-            <span class="cv" data-field="address">يُضاف</span>
+            <span class="cv" data-field="address"></span>
           </li>
-          <li>
+          <li hidden data-hide-if-empty>
             <span class="ci" aria-hidden="true">مواعيد العمل</span>
-            <span class="cv" data-field="hours">يُضاف</span>
+            <span class="cv" data-field="hours"></span>
           </li>
         </ul>
+        <p class="contact-empty" id="contactEmpty">للطلب والاستفسار تواصل معنا على واتساب</p>
         <p class="contact-foot">الطلب بالجملة للمحلات والتجار.</p>
       </div>
     </div>

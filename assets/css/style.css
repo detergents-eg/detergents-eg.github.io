@@ -743,6 +743,12 @@ code{
   color:#8ee6cd;
 }
 .cv{ color:#e6fbf4; }
+.contact-empty{
+  margin:2px 0 0;
+  font-size:15px;
+  line-height:1.8;
+  color:#cfe3da;
+}
 .contact-foot{
   margin:18px 0 0;
   font-size:13.5px;

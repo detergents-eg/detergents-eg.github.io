@@ -49,42 +49,20 @@
 
   document.querySelectorAll("[data-field]").forEach(function (el) {
     var key = el.getAttribute("data-field");
-    var val = fields[key];
-    if (val) {
-      el.textContent = val;
-      el.classList.remove("is-missing");
-    } else {
-      el.textContent = "يُضاف";
-      el.classList.add("is-missing");
-    }
+    el.textContent = fields[key] || "";
   });
 
-  /* ---------- 3) صندوق البيانات الناقصة + إظهار/إخفاء ---------- */
+  /* إظهار صفوف البيانات اللي ليها قيمة بس */
+  var filledRows = 0;
   document.querySelectorAll("[data-hide-if-empty]").forEach(function (el) {
     var f = el.querySelector("[data-field]");
-    var filled = f ? !f.classList.contains("is-missing") : false;
+    var filled = !!(f && f.textContent.trim());
     el.hidden = !filled;
+    if (filled) filledRows++;
   });
 
-  var note = document.getElementById("contactNote");
-  if (note) {
-    var missing = [];
-    if (!fields.whatsapp) missing.push("رقم الواتساب");
-    if (!fields.phone) missing.push("رقم التليفون");
-    if (!cfg.address) missing.push("العنوان");
-    if (!cfg.hours) missing.push("مواعيد العمل");
-
-    if (!missing.length) {
-      note.remove();
-    } else {
-      var slot = note.querySelector("[data-missing-list]");
-      if (slot) {
-        slot.textContent = missing.length > 1
-          ? missing.slice(0, -1).join(" و") + " و" + missing[missing.length - 1]
-          : missing[0];
-      }
-    }
-  }
+  var emptyLine = document.getElementById("contactEmpty");
+  if (emptyLine) emptyLine.hidden = filledRows > 0;
 
   /* ---------- 4) الهيدر عند التمرير ---------- */
   var header = document.getElementById("siteHeader");
